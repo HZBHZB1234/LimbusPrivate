@@ -1,0 +1,12 @@
+# build outputs
+doorstop/build/windows/
+core/bin/
+core/obj/
+packaging/out/
+packaging/dist/
+
+# doorstop is a separate fork repo (HZBHZB1234/UnityDoorstop); wired as a submodule later
+doorstop/
+
+# logs
+*.log
